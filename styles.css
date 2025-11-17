@@ -1,0 +1,54 @@
+:root {
+    --primary-color: #6c8ed9;
+    --accent-color: #f5a76c;
+    --bg-color: #fdfcf9;
+    --text-color: #4b4b4b;
+}
+
+body {
+    font-family: 'Muli', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    scroll-behavior: smooth;
+}
+
+/* 頁首漸層動畫 */
+#about {
+    position: relative;
+    background: linear-gradient(270deg, #6c8ed9, #f5a76c, #6c8ed9);
+    background-size: 600% 600%;
+    animation: gradientAnimation 20s ease infinite;
+    color: #fff;
+    padding: 6rem 2rem;
+    text-align: center;
+}
+@keyframes gradientAnimation {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.navbar { background-color: var(--primary-color) !important; }
+.nav-link { color: #fff !important; }
+.nav-link:hover { color: var(--accent-color) !important; }
+
+.resume-section { padding: 4rem 2rem; }
+
+.card {
+    box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.08);
+    border-radius: 1rem;
+    background-color: #fff9f3;
+    margin-bottom: 2rem;
+}
+
+.progress { height: 20px; background-color: #e6e6e6; }
+.progress-bar { background-color: var(--accent-color); width: 0; transition: width 1.5s ease-in-out; }
+
+.dev-icons i { font-size: 2rem; margin-right: 10px; color: var(--primary-color); transition: transform 0.3s, color 0.3s; }
+.dev-icons i:hover { transform: scale(1.2); color: var(--accent-color); }
+
+.social-icons a { margin: 0 10px; color: #fff; font-size: 1.5rem; }
+
+@media (max-width: 991px) { .resume-section { padding: 3rem 1rem; } }
+@media (max-width: 576px) { .resume-section { padding: 2rem 1rem; } }
